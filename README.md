@@ -165,7 +165,25 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+int main()
+{
+    int a = 100;
+    float b = 25.5;
+    char c = 'A';
+    char str[] = "Hello World";
+
+    printf("Integer literal: %d\n", a);
+    printf("Float literal: %.1f\n", b);
+    printf("Character literal: %c\n", c);
+    printf("String literal: %s\n", str);
+
+    return 0;
+}
 # Output:
+Integer literal: 100
+Float literal: 25.5
+Character literal: A
+String literal: Hello World
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
