@@ -1,2 +1,15 @@
 1. Build a C program to demonstrate the usage of different types of literals: integer, float, character, and string.
 #Aim#: To build a C program that prints integer, float, character, and string literals on the console using the printf() function.
+#include <stdio.h>
+int main()
+{
+int a=100;
+float b=25.5;
+char c='A';
+char str[]="Hello World";
+printf("Integer literal: %d\n",a);
+printf("Float literal: %.1f\n",b);
+printf("Character literal: %c\n",c);
+printf("String literal: %s\n",str);
+return 0;
+}
